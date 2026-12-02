@@ -804,6 +804,32 @@
     }
   },
   {
+    "clientId": "m3-bff",
+    "name": "M3 BFF: cliente confidencial para login server-side",
+    "enabled": true,
+    "publicClient": false,
+    "clientAuthenticatorType": "client-secret",
+    "secret": "b7e2c4a1-9f3d-4c68-8a21-5d6f0e7b3c94",
+    "standardFlowEnabled": false,
+    "implicitFlowEnabled": false,
+    "directAccessGrantsEnabled": true,
+    "serviceAccountsEnabled": false,
+    "protocol": "openid-connect",
+    "redirectUris": [
+      "*"
+    ],
+    "webOrigins": [
+      "*"
+    ],
+    "defaultClientScopes": [
+      "m3-token",
+      "basic"
+    ],
+    "attributes": {
+      "post.logout.redirect.uris": "*"
+    }
+  },
+  {
     "clientId": "m3-front",
     "name": "M3 frontend: solo codigo de autorizacion con PKCE S256",
     "enabled": true,
@@ -1229,7 +1255,7 @@
       "firstName": "Cliente"
     },
     {
-      "id": "c0d3c000-0000-4000-8000-000000000003",
+      "id": "a1f3c5d7-2b4e-4f60-8a91-3c5e7d9f0001",
       "username": "conductor.m3",
       "enabled": true,
       "emailVerified": true,
